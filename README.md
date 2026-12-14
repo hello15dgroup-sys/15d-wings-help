@@ -4,7 +4,7 @@ Standalone static HTML knowledge centre for **https://help.15dwings.com.ng**.
 
 ## Contents
 - Landing page: `index.html`
-- 18 standalone article pages, each in a root-level slug directory with its own `index.html`
+- 24 standalone article pages, each in a root-level slug directory with its own `index.html`
 - Shared responsive styling: `assets/css/styles.css`
 - Progressive enhancement: `assets/js/site.js`
 - Local brand mark and aircraft imagery: `assets/images/`

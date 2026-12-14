@@ -1,19 +1,138 @@
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Syncopate:wght@400;700&display=swap');
+@import url('https://fonts.cdnfonts.com/css/monument-extended');
 :root{--blue:#1877f2;--ink:#101318;--muted:#68717e;--line:#e4e8ee;--paper:#fff;--soft:#f5f7fa;--dark:#090d13;--gold:#b69a64;--max:1180px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Lexend',Arial,sans-serif;font-size:16px;line-height:1.75}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.shell{width:min(var(--max),calc(100% - 48px));margin:auto}.topbar{height:5px;background:var(--blue)}header{border-bottom:1px solid var(--line);background:#fff}.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:13px;color:var(--ink);font-weight:600;letter-spacing:.02em}.brandmark{width:38px;height:38px;border:1.5px solid var(--blue);display:grid;place-items:center;color:var(--blue);font:700 14px 'Syncopate',sans-serif}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.15em;text-transform:uppercase}.navlinks{display:flex;gap:26px;align-items:center;font-size:13px}.navlinks a{color:#3d4652}.navlinks .navcta{background:var(--blue);color:white;padding:11px 17px;border-radius:2px}.hero{padding:88px 0 78px;background:linear-gradient(90deg,#f6f8fb 1px,transparent 1px),linear-gradient(#f6f8fb 1px,transparent 1px);background-size:42px 42px;background-color:#fff;border-bottom:1px solid var(--line)}.eyebrow{color:var(--blue);font-size:11px;font-weight:600;letter-spacing:.19em;text-transform:uppercase}.hero h1,.article-head h1{font:400 clamp(32px,5.1vw,62px)/1.16 'Syncopate',sans-serif;letter-spacing:-.055em;max-width:980px;margin:18px 0 22px}.hero p{font-size:18px;color:#56606d;max-width:720px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;padding:13px 19px;background:var(--blue);color:white;font-size:13px;font-weight:600;border-radius:2px}.btn.secondary{background:white;color:var(--ink);border:1px solid #cfd6df}.hero-meta{margin-top:42px;color:#78818d;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.section{padding:66px 0}.section h2{font:400 25px/1.3 'Syncopate',sans-serif;letter-spacing:-.04em;margin:0 0 22px}.section-intro{color:var(--muted);max-width:690px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}.tile{border:1px solid var(--line);padding:24px;background:#fff;min-height:178px;transition:border-color .2s,transform .2s}.tile:hover{border-color:var(--blue);transform:translateY(-2px);text-decoration:none}.tile .num{color:var(--blue);font-size:11px;letter-spacing:.15em}.tile h3{font-size:16px;line-height:1.45;color:var(--ink);margin:13px 0 8px}.tile p{font-size:13px;line-height:1.65;color:var(--muted);margin:0}.article-hero{padding:60px 0 48px;border-bottom:1px solid var(--line);background:var(--soft)}.breadcrumbs{font-size:12px;color:#77818e;margin-bottom:28px}.breadcrumbs a{color:#596473}.article-head h1{font-size:clamp(29px,4.2vw,49px);max-width:950px}.article-head .dek{font-size:18px;color:#56606d;max-width:790px}.article-meta{font-size:11px;color:#7a8490;letter-spacing:.1em;text-transform:uppercase;margin-top:25px}.article-layout{display:grid;grid-template-columns:minmax(0,760px) 250px;gap:74px;padding:55px 0 80px}.prose{min-width:0}.prose h2{font:400 22px/1.35 'Syncopate',sans-serif;letter-spacing:-.04em;margin:48px 0 16px}.prose h3{font-size:17px;margin:28px 0 8px}.prose p,.prose li{color:#424c59}.prose ul,.prose ol{padding-left:23px}.prose li{padding:4px 0}.prose blockquote{margin:28px 0;padding:18px 22px;border-left:3px solid var(--blue);background:var(--soft);color:#394452}.prose table{width:100%;border-collapse:collapse;margin:22px 0;font-size:14px}.prose th,.prose td{text-align:left;border-bottom:1px solid var(--line);padding:12px 10px;vertical-align:top}.prose th{background:var(--soft);font-weight:600}.note{padding:17px 20px;background:#f5f8ff;border:1px solid #dce8ff;margin:24px 0;font-size:14px}.toc{position:sticky;top:24px;align-self:start;border-left:1px solid var(--line);padding-left:22px}.toc strong{font-size:11px;text-transform:uppercase;letter-spacing:.13em}.toc a{display:block;color:#697381;font-size:12px;line-height:1.5;padding:7px 0}.related{border-top:1px solid var(--line);padding-top:25px;margin-top:55px}.related h2{font-size:16px}.related a{display:block;padding:7px 0;font-size:14px}.cta-panel{margin:55px 0 0;padding:28px;background:var(--dark);color:white}.cta-panel h2{font:400 21px 'Syncopate',sans-serif;margin:0 0 12px}.cta-panel p{color:#b9c1cb}.cta-panel .btn{margin:7px 8px 0 0}.cta-panel .btn.secondary{background:transparent;color:white;border-color:#46505d}footer{background:#080c12;color:#c7ced8;padding:54px 0 28px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.footer-brand{font:400 19px 'Syncopate',sans-serif;color:#fff}.footer-grid p,.footer-grid a{font-size:13px;color:#aab3bf}.footer-grid a{display:block;padding:4px 0}.copyright{border-top:1px solid #28303b;margin-top:40px;padding-top:20px;font-size:11px;color:#7d8794}.mobile-menu{display:none}.search-note{font-size:12px;color:#7a8490}.faq details{border-bottom:1px solid var(--line);padding:15px 0}.faq summary{font-weight:600;cursor:pointer}.faq details p{margin-bottom:0}@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.article-layout{grid-template-columns:1fr;gap:30px}.toc{position:static;order:-1;border-left:0;border-bottom:1px solid var(--line);padding:0 0 16px}.toc a{display:inline-block;margin-right:12px}.footer-grid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.shell{width:min(var(--max),calc(100% - 32px))}.nav{min-height:70px}.navlinks a:not(.navcta){display:none}.navlinks{gap:8px}.hero{padding:62px 0}.hero h1{font-size:31px}.hero p{font-size:16px}.grid{grid-template-columns:1fr}.section{padding:48px 0}.article-hero{padding:38px 0}.article-layout{padding:35px 0 55px}.prose h2{font-size:19px}.footer-grid{grid-template-columns:1fr;gap:22px}}
 .aircraft-gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:28px 0}.aircraft-gallery figure{margin:0;border:1px solid var(--line);background:#fff}.aircraft-gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.aircraft-gallery figcaption{padding:10px 12px;font-size:12px;color:var(--muted)}@media(max-width:850px){.aircraft-gallery{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.aircraft-gallery{grid-template-columns:repeat(2,1fr)}}.brandmark{background:url('/assets/images/15d-mark.svg') center/cover no-repeat;border:0;color:transparent;font-size:0}
 .brandmark{background:url('/assets/images/15d-mark.svg') center/contain no-repeat;border:0;color:transparent;font-size:0}.aircraft-showcase{background:#f7f9fb}.showcase-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:28px 0 14px}.showcase-grid a{display:block;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:12px;font-weight:600}.showcase-grid a:hover{border-color:var(--blue);text-decoration:none}.showcase-grid img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.showcase-grid span{display:block;padding:10px 12px}@media(max-width:850px){.showcase-grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.showcase-grid{grid-template-columns:repeat(2,1fr)}}
-
-
-/* 15D WINGS HELP CENTRE — APPROVED BRAND TYPOGRAPHY AND COLOUR SYSTEM */
-:root{--blue:#1877F2;--navy:#071426;--gold:#C5A059;--paper:#FFFFFF;--ink:#071426;--muted:#667085;--line:#E4E8EF;--soft:#F4F7FB;--dark:#071426}
-body,body *{font-family:'Lexend',Arial,sans-serif;text-transform:none;font-style:normal}
-.hero h1,.article-head h1{font-family:'Syncopate',sans-serif!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:0!important}
-.section h2,.tile h3,.prose h2,.prose h3,.related h2,.cta-panel h2{font-family:'Monument-Extended','Arial Narrow',sans-serif!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:0!important}
-.brandmark,.footer-brand{font-family:'Syncopate',sans-serif!important;font-weight:400!important;text-transform:uppercase!important}
-body:has(.article-layout),body:has(.article-layout) *{font-family:'Lexend',Arial,sans-serif!important;font-weight:400;text-transform:none!important;font-style:normal!important}
-body:has(.article-layout) .article-head h1{font-family:'Syncopate',sans-serif!important;text-transform:uppercase!important;font-weight:400!important}
-body:has(.article-layout) .prose h2,body:has(.article-layout) .prose h3,body:has(.article-layout) .related h2,body:has(.article-layout) .cta-panel h2{font-family:'Monument-Extended','Arial Narrow',sans-serif!important;text-transform:uppercase!important;font-weight:400!important}
-body:has(.article-layout) .prose p,body:has(.article-layout) .prose li,body:has(.article-layout) .prose td,body:has(.article-layout) .prose th,body:has(.article-layout) .article-head .dek,body:has(.article-layout) .breadcrumbs,body:has(.article-layout) .article-meta{font-family:'Lexend',Arial,sans-serif!important;text-transform:none!important;font-size:15px;line-height:1.85}
-body:has(.article-layout) .prose h2{font-size:20px;line-height:1.45}body:has(.article-layout) .prose h3{font-size:17px;line-height:1.5}
-a{color:var(--blue)}.navlinks .navcta,.btn{background:var(--blue)}footer,.cta-panel{background:var(--navy)}.eyebrow,.hero-meta,.article-meta{color:var(--gold)}
+/* 15D WINGS HELP CENTRE — BRAND TYPOGRAPHY, COLOUR AND RESPONSIVE SYSTEM */
+:root{
+  --blue:#1877F2;
+  --navy:#071426;
+  --gold:#C5A059;
+  --paper:#FFFFFF;
+  --ink:#071426;
+  --muted:#667085;
+  --line:#E4E8EF;
+  --soft:#F4F7FB;
+  --dark:#071426;
+  --page-gutter:clamp(16px,4vw,32px);
+}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{
+  min-width:320px;
+  overflow-x:hidden;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Lexend',Arial,sans-serif;
+  font-weight:400;
+  font-size:16px;
+  line-height:1.75;
+  padding-left:env(safe-area-inset-left);
+  padding-right:env(safe-area-inset-right);
+}
+body *{font-family:'Lexend',Arial,sans-serif}
+.shell{width:min(var(--max),calc(100% - (2 * var(--page-gutter))));min-width:0}
+a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a{color:var(--blue)}
+/* Main page and article titles: Syncopate Regular, uppercase. */
+.hero h1,.article-head h1{
+  font-family:'Syncopate',sans-serif;
+  font-weight:400;
+  text-transform:uppercase;
+  letter-spacing:.015em;
+  line-height:1.3;
+  overflow-wrap:anywhere;
+  max-width:980px;
+}
+/* Subtitles and article section headings: Monument Extended, uppercase. */
+.section h2,.prose h2,.prose h3,.related h2,.cta-panel h2{
+  font-family:'Monument Extended','Arial Narrow',sans-serif;
+  font-weight:400;
+  text-transform:uppercase;
+  letter-spacing:-.025em;
+  line-height:1.45;
+  overflow-wrap:anywhere;
+}
+/* Card titles remain readable Lexend sentence case, not display typography. */
+.tile h3{
+  font-family:'Lexend',Arial,sans-serif;
+  font-weight:500;
+  text-transform:none;
+  letter-spacing:0;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+.prose h2{font-size:clamp(18px,2vw,21px);margin:48px 0 16px}
+.prose h3{font-size:clamp(16px,1.7vw,18px);margin:28px 0 8px}
+.prose p,.prose li,.prose td,.prose th,.article-head .dek,.breadcrumbs{
+  font-family:'Lexend',Arial,sans-serif;
+  text-transform:none;
+  font-weight:400;
+  line-height:1.85;
+  overflow-wrap:anywhere;
+}
+.prose p,.prose li{color:#424C59}
+.prose table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.prose img,.prose video,.prose iframe{max-width:100%;height:auto}
+.brandmark,.footer-brand{
+  font-family:'Syncopate',sans-serif;
+  font-weight:400;
+  text-transform:uppercase;
+}
+.eyebrow,.hero-meta,.article-meta,.section .eyebrow,.toc strong,.tile .num{
+  font-family:'Syncopate',sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.12em;
+}
+.eyebrow{color:var(--blue)}
+.hero-meta,.article-meta{color:var(--gold)}
+.navlinks .navcta,.btn{background:var(--blue)}
+footer,.cta-panel{background:var(--navy)}
+.tile{border-radius:2px}
+.tile:hover{border-color:var(--blue)}
+/* Keep the contents legible and prevent grid/flex children from forcing overflow. */
+.grid,.article-layout,.prose,.footer-grid,.nav,.navlinks,.hero-actions{min-width:0}
+@media(max-width:850px){
+  .article-layout{grid-template-columns:minmax(0,1fr);gap:28px}
+  .toc{position:static;order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+}
+@media(max-width:600px){
+  .shell{width:calc(100% - 32px)}
+  .nav{min-height:68px;gap:12px}
+  .brand{gap:9px;min-width:0}
+  .brandmark{flex:0 0 34px;width:34px;height:34px}
+  .brand small{font-size:9px;letter-spacing:.1em}
+  .navlinks{gap:7px;flex:0 0 auto}
+  .navlinks a:not(.navcta){display:none}
+  .navlinks .navcta{padding:10px 11px;font-size:11px;white-space:nowrap}
+  .hero{padding:58px 0 52px}
+  .hero h1{font-size:clamp(27px,8vw,34px);line-height:1.3}
+  .hero p,.article-head .dek{font-size:15px;line-height:1.75}
+  .hero-meta{font-size:9px;letter-spacing:.1em;line-height:1.8}
+  .section{padding:46px 0}
+  .section h2{font-size:clamp(18px,5.5vw,22px)}
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .tile{min-height:0;padding:20px}
+  .article-hero{padding:34px 0 30px}
+  .breadcrumbs{font-size:11px;margin-bottom:20px}
+  .article-head h1{font-size:clamp(25px,7.4vw,34px);line-height:1.35;letter-spacing:0}
+  .article-meta{font-size:9px;line-height:1.7}
+  .article-layout{padding:30px 0 48px}
+  .prose h2{font-size:18px;line-height:1.5;margin:38px 0 13px}
+  .prose h3{font-size:16px;margin:24px 0 8px}
+  .prose p,.prose li{font-size:15px;line-height:1.85}
+  .prose blockquote,.note{padding:15px 16px}
+  .toc{padding:0 0 14px}
+  .toc a{display:inline-block;margin:4px 10px 4px 0}
+  .cta-panel{padding:22px 18px}
+  .cta-panel h2{font-size:18px}
+  .footer-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+  footer{padding:42px 0 calc(24px + env(safe-area-inset-bottom))}
+  .copyright{line-height:1.7}
+  .aircraft-gallery,.showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}

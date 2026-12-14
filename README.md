@@ -8,7 +8,7 @@ Standalone static HTML knowledge centre for **https://help.15dwings.com.ng**.
 - Shared responsive styling: `assets/css/styles.css`
 - Progressive enhancement: `assets/js/site.js`
 - Local brand mark and aircraft imagery: `assets/images/`
-- Crawler discovery: `robots.txt` and `sitemap.xml`
+- Crawler discovery: `robots.txt`, `sitemap.xml` and an AI-readable `llms.txt` index
 - Clean-path handling: `_redirects`
 - Baseline response headers: `_headers`
 - Custom not-found page: `404.html`

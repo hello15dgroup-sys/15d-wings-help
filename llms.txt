@@ -1,0 +1,45 @@
+# 15D Wings™ Help Centre
+
+> Practical public guidance for private-flight planning, aircraft sourcing, charter pricing, passenger preparation and the 15D Wings™ VIP App.
+
+Canonical website: https://help.15dwings.com.ng/
+Main website: https://15dwings.com.ng/
+Standard flight requests (72 hours or more before departure): https://fly.15dwings.com.ng/
+Urgent flight requests (less than 72 hours before departure): https://urgent.15dwings.com.ng/
+15D Wings™ VIP App: https://vip.15dwings.com.ng/
+Customer support: ops@15dwings.com.ng
+
+## Important service boundaries
+
+- 15D Wings™ coordinates private-flight requests and aircraft sourcing. It does not claim to own or operate every aircraft offered.
+- Aircraft operation, airworthiness, crew, dispatch and regulatory compliance remain the licensed operator's responsibility. The Pilot in Command retains final operational authority.
+- A preliminary estimate is not a final operator quotation, aircraft reservation or guarantee of availability.
+- For urgent requests, a GO result means the request may proceed to sourcing. It is not an operational clearance, flight release or confirmation that an aircraft is available.
+- The published urgent policy describes a US$160 sourcing fee (or stated NGN equivalent) after a GO result if the customer elects to proceed. It is non-refundable once sourcing work begins. The initial feasibility assessment is free.
+- Standard booking fees, contingency reserve treatment, cancellations and refunds are governed by the published customer policy and the terms shown for the specific mission. Third-party bank, payment-processing and FX charges may be deducted from otherwise refundable amounts.
+- Aircraft category examples and estimate-engine assumptions are not universal aircraft performance guarantees or live market prices.
+
+## Articles
+
+- [The Complete Guide to Booking a Private Jet](https://help.15dwings.com.ng/the-complete-guide-to-booking-a-private-jet/)
+- [How to Book a Private Jet Urgently](https://help.15dwings.com.ng/how-to-book-a-private-jet-urgently/)
+- [How Much Does It Cost to Book a Private Jet?](https://help.15dwings.com.ng/how-much-does-it-cost-to-book-a-private-jet/)
+- [10 Private Jet Manufacturers and Aircraft Brands to Know](https://help.15dwings.com.ng/top-private-jet-manufacturers-and-brands/)
+- [Which Private Jet Should I Book?](https://help.15dwings.com.ng/which-private-jet-should-i-book/)
+- [How Far in Advance Should I Book a Private Jet?](https://help.15dwings.com.ng/how-far-in-advance-should-i-book-a-private-jet/)
+- [Private Jet Booking Fees, Cancellations and Refunds](https://help.15dwings.com.ng/private-jet-booking-fees-cancellations-and-refunds/)
+- [How to Use the 15D Wings™ VIP App](https://help.15dwings.com.ng/how-to-use-the-15d-wings-vip-app/)
+- [What Documents Do You Need to Fly on a Private Jet?](https://help.15dwings.com.ng/what-documents-do-you-need-to-fly-on-a-private-jet/)
+- [What Happens if Your Private Jet Develops a Technical Problem?](https://help.15dwings.com.ng/what-happens-if-your-private-jet-develops-a-technical-problem/)
+- [Why Fly with 15D Wings™?](https://help.15dwings.com.ng/why-fly-with-15d-wings/)
+- [Why Private Jet Prices Are Not Fixed](https://help.15dwings.com.ng/why-private-jet-prices-are-not-fixed/)
+- [How 15D Wings™ Calculates Your Flight Estimate](https://help.15dwings.com.ng/how-15d-wings-calculates-your-flight-estimate/)
+- [What Is a Sourcing Activation Payment?](https://help.15dwings.com.ng/what-is-a-sourcing-activation-payment/)
+- [What Is the Mission Contingency Reserve?](https://help.15dwings.com.ng/what-is-the-mission-contingency-reserve/)
+- [How 15D Wings™ Sources Your Aircraft](https://help.15dwings.com.ng/how-we-source-your-aircraft/)
+- [What Happens After I Submit a Flight Request?](https://help.15dwings.com.ng/what-happens-after-i-submit-a-flight-request/)
+- [Can I Choose My Private Jet?](https://help.15dwings.com.ng/can-i-choose-my-private-jet/)
+
+## Source of truth
+
+For mission-specific pricing, timing, refund eligibility and operational requirements, the customer's mission documents and the applicable 15D Wings™ customer terms take precedence over general educational articles.

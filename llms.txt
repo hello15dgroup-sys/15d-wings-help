@@ -57,3 +57,5 @@ For mission-specific pricing, timing, refund eligibility and operational require
 - [HOW TO CHANGE A CONFIRMED PRIVATE JET ITINERARY](https://help.15dwings.com.ng/how-to-change-a-confirmed-private-jet-itinerary/)
 - [PRIVATE JET CABIN FACILITIES AND ONBOARD SERVICES](https://help.15dwings.com.ng/private-jet-cabin-facilities-and-onboard-services/)
 - [WHAT IS AN FBO AND HOW DO PRIVATE TERMINAL DEPARTURES WORK?](https://help.15dwings.com.ng/what-is-an-fbo-and-how-private-terminal-departures-work/)
+
+- [PRIVATE JET PASSENGER SECURITY AND PRIVACY]( https://help.15dwings.com.ng/private-jet-passenger-security-and-privacy/ )

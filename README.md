@@ -4,7 +4,7 @@ Standalone static HTML knowledge centre for **https://help.15dwings.com.ng**.
 
 ## Contents
 - Landing page: `index.html`
-- 24 standalone article pages, each in a root-level slug directory with its own `index.html`
+- 32 standalone article pages, each in a root-level slug directory with its own `index.html`
 - Shared responsive styling: `assets/css/styles.css`
 - Progressive enhancement: `assets/js/site.js`
 - Local brand mark and aircraft imagery: `assets/images/`
@@ -20,4 +20,4 @@ Deploy the repository root as the static output directory (Cloudflare Pages or a
 The articles distinguish 15D Wings™' customer coordination and aircraft-sourcing role from the licensed operator's responsibility for aircraft operation and the Pilot in Command's final authority. Fee and refund descriptions reflect the supplied published customer policy. The estimate-methodology article documents inspected booking-engine configuration values as preliminary assumptions, not guaranteed market prices or live operator quotes. Reconfirm all policy amounts and wording against current customer terms before changing them.
 
 ## Brand assets and fonts
-The 15D mark and aircraft category photographs are local copies of existing assets from the `hello15dgroup-sys/15D-Wings` repository; they are served from this help repository rather than hotlinked. Syncopate and Lexend are loaded from Google Fonts. Monument Extended is not bundled; add only a properly licensed font file before using it.
+The 15D mark and aircraft category photographs are local copies of existing assets from the `hello15dgroup-sys/15D-Wings` repository; they are served from this help repository rather than hotlinked. Syncopate is loaded from Google Fonts and applied at regular weight in uppercase throughout article pages. Lexend remains available for non-article site areas. Monument Extended is not bundled; add only a properly licensed font file before using it.

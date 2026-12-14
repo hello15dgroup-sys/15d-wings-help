@@ -9,11 +9,11 @@
 :root{--blue:#1877F2;--navy:#071426;--gold:#C5A059;--paper:#FFFFFF;--ink:#071426;--muted:#667085;--line:#E4E8EF;--soft:#F4F7FB;--dark:#071426}
 body,body *{font-family:'Lexend',Arial,sans-serif;text-transform:none;font-style:normal}
 .hero h1,.article-head h1{font-family:'Syncopate',sans-serif!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:0!important}
-.section h2,.prose h2,.prose h3,.related h2,.cta-panel h2{font-family:'Monument Extended','Arial Narrow',sans-serif!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:0!important}
+.section h2,.tile h3,.prose h2,.prose h3,.related h2,.cta-panel h2{font-family:'Monument-Extended','Arial Narrow',sans-serif!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:0!important}
 .brandmark,.footer-brand{font-family:'Syncopate',sans-serif!important;font-weight:400!important;text-transform:uppercase!important}
 body:has(.article-layout),body:has(.article-layout) *{font-family:'Lexend',Arial,sans-serif!important;font-weight:400;text-transform:none!important;font-style:normal!important}
 body:has(.article-layout) .article-head h1{font-family:'Syncopate',sans-serif!important;text-transform:uppercase!important;font-weight:400!important}
-body:has(.article-layout) .prose h2,body:has(.article-layout) .prose h3,body:has(.article-layout) .related h2,body:has(.article-layout) .cta-panel h2{font-family:'Monument Extended','Arial Narrow',sans-serif!important;text-transform:uppercase!important;font-weight:400!important}
+body:has(.article-layout) .prose h2,body:has(.article-layout) .prose h3,body:has(.article-layout) .related h2,body:has(.article-layout) .cta-panel h2{font-family:'Monument-Extended','Arial Narrow',sans-serif!important;text-transform:uppercase!important;font-weight:400!important}
 body:has(.article-layout) .prose p,body:has(.article-layout) .prose li,body:has(.article-layout) .prose td,body:has(.article-layout) .prose th,body:has(.article-layout) .article-head .dek,body:has(.article-layout) .breadcrumbs,body:has(.article-layout) .article-meta{font-family:'Lexend',Arial,sans-serif!important;text-transform:none!important;font-size:15px;line-height:1.85}
 body:has(.article-layout) .prose h2{font-size:20px;line-height:1.45}body:has(.article-layout) .prose h3{font-size:17px;line-height:1.5}
 a{color:var(--blue)}.navlinks .navcta,.btn{background:var(--blue)}footer,.cta-panel{background:var(--navy)}.eyebrow,.hero-meta,.article-meta{color:var(--gold)}
